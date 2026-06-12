@@ -28,8 +28,8 @@ This is a fully functional **eCommerce store** built with the **MERN stack** and
 
 ### 1. Clone the repository:
 ```bash
-git clone https://github.com/ArfanAbid/E-Commerce-Store.git
-cd ecommerce-store
+git clone https://github.com/MUHAMMADHASSNAT/E-Commerce-RedisPowered.git
+cd E-Commerce-RedisPowered
 ```
 
 ### 2. Install dependencies:
@@ -72,6 +72,13 @@ npm start
 cd frontend
 npm start
 ```
+
+## Contributors
+
+This project was built together by:
+
+- **Muhammad Hassnat** — Backend development, MongoDB & Redis integration, API design, deployment setup
+- **Saba Gul** — Frontend development, UI/UX design, React components, and Stripe checkout integration
 
 ## Contributing
 
